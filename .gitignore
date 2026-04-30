@@ -1,0 +1,18 @@
+# Data files (too large for git — download via data/download_data.py)
+data/*.parquet
+data/raw/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
